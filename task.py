@@ -9,5 +9,5 @@ def validate_title(title: str) -> str:
     return cleaned
 
 
-def is_overdue(due: date) -> bool:
-    return due < date.today()
+def is_overdue(due: date, today: date) -> bool:
+    return due < today
